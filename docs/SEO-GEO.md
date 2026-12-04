@@ -11,7 +11,7 @@
 ## Aktuell gesperrt (bewusst)
 Die Seite steht auf noindex, ebenso robots.txt. Zum Livegang:
 1. In src/seo.ts INDEXING auf true setzen und neu bauen
-2. robots.txt ersetzen durch "User-agent: *" und "Allow: /"
+2. robots.txt ersetzen (Subdomain-Adresse: finesttravelafrica.travel-reiseagentur.de) durch "User-agent: *" und "Allow: /"
 
 ## Wichtige Einschränkung
-Die Reisen laufen über #-Adressen (z. B. /finesttravel/#kap-bis-kariega). Google wertet alles nach dem # nicht als eigene Seite. Für gute Platzierungen einzelner Reisen braucht jede Reise eine echte Adresse (z. B. /finesttravel/reisen/kap-bis-kariega/). Das geht mit vorab erzeugten HTML-Seiten, ein größerer Schritt.
+Die Reisen laufen über #-Adressen (z. B. /#kap-bis-kariega). Google wertet alles nach dem # nicht als eigene Seite. Für gute Platzierungen einzelner Reisen braucht jede Reise eine echte Adresse (z. B. /reisen/kap-bis-kariega/). Das geht mit vorab erzeugten HTML-Seiten, ein größerer Schritt.

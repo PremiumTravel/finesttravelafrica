@@ -1,0 +1,4 @@
+# Solange die Seite noch nicht freigegeben ist: alles sperren.
+# Bei Livegang diesen Block ersetzen (siehe SEO-GEO.md).
+User-agent: *
+Disallow: /
